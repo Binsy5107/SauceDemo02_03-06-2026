@@ -38,7 +38,7 @@ public class CheckoutCompleteTest extends Base {
 			userinformationdetailspage.enterUserInformationDeatils(firstname,lastname,postalcode);
 			userinformationdetailspage.ClickOnContinueButton();
 			boolean CheckoutSuccessfullMsg = userinformationdetailspage.getcheckOutPageSuccessFullMsg();			
-			Assert.assertTrue(CheckoutSuccessfullMsg,"user didnt get to the checkout page");
+			Assert.assertTrue(CheckoutSuccessfullMsg,"user  didnt get to the checkout page");
 			
 			
 			CheckoutCompletePage checkoutcomplete=new CheckoutCompletePage(driver);

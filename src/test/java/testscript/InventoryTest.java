@@ -22,7 +22,7 @@ public class InventoryTest extends Base {
 		InventoryPage inventorypage=new InventoryPage(driver);
 		inventorypage.ClickOnAddToCartButtonOfBackPack();
 		String count=inventorypage.getShoppingCartBadgeCount();
-		Assert.assertEquals(count, "1"," Cart badge count is wrong! Expected 1 but got: " + count);
+		Assert.assertEquals(count, "1","  Cart badge count is wrong! Expected 1 but got: " + count);
 	}
 	
 }

@@ -28,7 +28,7 @@ public class ShoppingCartTest extends Base{
 			shoppingcartpage.getShoppingCartButtonText();
 			shoppingcartpage.ClickOncheckOutButton();
 			String Text=shoppingcartpage.getyourInformationPageText();
-			Assert.assertEquals(Text, "Checkout: Your Information","The text we got  doesnt match!");
+			Assert.assertEquals(Text, "Checkout: Your  Information","The text we got  doesnt match!");
 	
 	}
 

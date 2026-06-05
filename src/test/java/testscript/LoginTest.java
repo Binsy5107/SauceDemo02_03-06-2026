@@ -29,7 +29,7 @@ public class LoginTest extends Base{
 		
 		String expectedURL = "https://www.saucedemo.com/inventory.html";
 	    String actualURL = driver.getCurrentUrl();
-	    Assert.assertEquals(actualURL, expectedURL, " Login Failed — URL did not match!");
+	    Assert.assertEquals(actualURL, expectedURL, " Login  Failed — URL did not match!");
 	}
 
 @DataProvider(name = "logindata")
