@@ -1,16 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-03T13:00:41 IST" name="Suite" finished-at="2026-06-03T13:00:50 IST" duration-ms="9021">
+  <suite started-at="2026-06-03T17:56:08 IST" name="Suite" finished-at="2026-06-03T17:56:22 IST" duration-ms="14258">
     <groups>
-      <group name="smoke">
-        <method signature="LoginTest.verifyvalidusernamepasswordcredntails()[pri:0, instance:testscript.LoginTest@46d59067]" name="verifyvalidusernamepasswordcredntails" class="testscript.LoginTest"/>
-      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-06-03T13:00:41 IST" name="Test" finished-at="2026-06-03T13:00:50 IST" duration-ms="9021">
+    <test started-at="2026-06-03T17:56:08 IST" name="Test" finished-at="2026-06-03T17:56:22 IST" duration-ms="14258">
       <class name="testscript.LoginTest">
-        <test-method is-config="true" signature="intilizebrowser(java.lang.String)[pri:0, instance:testscript.LoginTest@46d59067]" started-at="2026-06-03T13:00:41 IST" name="intilizebrowser" finished-at="2026-06-03T13:00:48 IST" duration-ms="7037" status="PASS">
+        <test-method is-config="true" signature="intilizebrowser(java.lang.String)[pri:0, instance:testscript.LoginTest@465232e9]" started-at="2026-06-03T17:56:08 IST" name="intilizebrowser" finished-at="2026-06-03T17:56:12 IST" duration-ms="4727" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -21,7 +18,57 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- intilizebrowser -->
-        <test-method signature="verifyvalidusernamepasswordcredntails()[pri:0, instance:testscript.LoginTest@46d59067]" started-at="2026-06-03T13:00:48 IST" name="verifyvalidusernamepasswordcredntails" finished-at="2026-06-03T13:00:50 IST" duration-ms="1387" status="FAIL">
+        <test-method signature="verifyvalidusernamepasswordcredntails(java.lang.String,java.lang.String)[pri:0, instance:testscript.LoginTest@465232e9]" started-at="2026-06-03T17:56:12 IST" name="verifyvalidusernamepasswordcredntails" data-provider="logindata" finished-at="2026-06-03T17:56:13 IST" duration-ms="586" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyvalidusernamepasswordcredntails -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@465232e9]" started-at="2026-06-03T17:56:13 IST" name="closeBrowser" finished-at="2026-06-03T17:56:13 IST" duration-ms="314" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyvalidusernamepasswordcredntails status=SUCCESS method=LoginTest.verifyvalidusernamepasswordcredntails(java.lang.String,java.lang.String)[pri:0, instance:testscript.LoginTest@465232e9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="intilizebrowser(java.lang.String)[pri:0, instance:testscript.LoginTest@465232e9]" started-at="2026-06-03T17:56:13 IST" name="intilizebrowser" finished-at="2026-06-03T17:56:17 IST" duration-ms="3193" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intilizebrowser -->
+        <test-method signature="verifyvalidusernamepasswordcredntails(java.lang.String,java.lang.String)[pri:0, instance:testscript.LoginTest@465232e9]" started-at="2026-06-03T17:56:17 IST" name="verifyvalidusernamepasswordcredntails" data-provider="logindata" finished-at="2026-06-03T17:56:17 IST" duration-ms="378" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[Login Failed — URL did not match! expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]]]>
@@ -33,7 +80,7 @@ at org.testng.Assert.failNotEquals(Assert.java:1590)
 at org.testng.Assert.assertEqualsImpl(Assert.java:150)
 at org.testng.Assert.assertEquals(Assert.java:132)
 at org.testng.Assert.assertEquals(Assert.java:656)
-at testscript.LoginTest.verifyvalidusernamepasswordcredntails(LoginTest.java:29)
+at testscript.LoginTest.verifyvalidusernamepasswordcredntails(LoginTest.java:31)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -68,11 +115,49 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyvalidusernamepasswordcredntails -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@46d59067]" started-at="2026-06-03T13:00:50 IST" name="closeBrowser" finished-at="2026-06-03T13:00:50 IST" duration-ms="477" status="PASS">
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@465232e9]" started-at="2026-06-03T17:56:17 IST" name="closeBrowser" finished-at="2026-06-03T17:56:17 IST" duration-ms="380" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyvalidusernamepasswordcredntails status=FAILURE method=LoginTest.verifyvalidusernamepasswordcredntails()[pri:0, instance:testscript.LoginTest@46d59067] output={null}]]]>
+                <![CDATA[[TestResult name=verifyvalidusernamepasswordcredntails status=FAILURE method=LoginTest.verifyvalidusernamepasswordcredntails(java.lang.String,java.lang.String)[pri:0, instance:testscript.LoginTest@465232e9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="intilizebrowser(java.lang.String)[pri:0, instance:testscript.LoginTest@465232e9]" started-at="2026-06-03T17:56:17 IST" name="intilizebrowser" finished-at="2026-06-03T17:56:21 IST" duration-ms="3721" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intilizebrowser -->
+        <test-method signature="verifyvalidusernamepasswordcredntails(java.lang.String,java.lang.String)[pri:0, instance:testscript.LoginTest@465232e9]" started-at="2026-06-03T17:56:21 IST" name="verifyvalidusernamepasswordcredntails" data-provider="logindata" finished-at="2026-06-03T17:56:22 IST" duration-ms="461" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[problem_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyvalidusernamepasswordcredntails -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@465232e9]" started-at="2026-06-03T17:56:22 IST" name="closeBrowser" finished-at="2026-06-03T17:56:22 IST" duration-ms="390" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyvalidusernamepasswordcredntails status=SUCCESS method=LoginTest.verifyvalidusernamepasswordcredntails(java.lang.String,java.lang.String)[pri:0, instance:testscript.LoginTest@465232e9] output={null}]]]>
               </value>
             </param>
           </params>

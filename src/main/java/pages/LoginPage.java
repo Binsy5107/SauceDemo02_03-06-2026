@@ -16,17 +16,21 @@ public class LoginPage {
 	{
 		this.driver=driver;
 		PageFactory.initElements(driver, this);
+		
 	}
-	public void enterusername(String username2)
+	public LoginPage enterusername(String username2)
 	{
 		username.sendKeys(username2);
+		return this;
 	}
-	public void enterpassword(String password2)
+	public LoginPage enterpassword(String password2)
 	{
 		password.sendKeys(password2);
+		return this;
 	}
-	public void clickLogin()
+	public InventoryPage clickLogin()
 	{
 		login.click();
+		return new InventoryPage(driver);
 	}
 }

@@ -11,7 +11,7 @@
         <methods>
           <include name="closeBrowser"/>
           <include name="intilizebrowser"/>
-          <include name="verifyvalidusernamepasswordcredntails"/>
+          <include name="verifyvalidusernamepasswordcredntails" invocation-numbers="1"/>
         </methods>
       </class> <!-- testscript.LoginTest -->
     </classes>

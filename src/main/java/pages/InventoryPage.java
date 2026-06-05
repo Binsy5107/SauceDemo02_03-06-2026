@@ -21,14 +21,16 @@ public class InventoryPage {
 
 
 
-	public void ClickOnAddToCartButtonOfBackPack()
+	public InventoryPage ClickOnAddToCartButtonOfBackPack()
 	{
 		AddToCartButtonOfBackPack.click();
+		return this;
 	}
 	
 	public String getShoppingCartBadgeCount()
 	{
 		return ShoppingCartBadge.getText();
+		
 	}
 
 }
